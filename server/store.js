@@ -1,6 +1,6 @@
 import fs from 'fs';
 import path from 'path';
-import { Document } from 'flexsearch';
+import FlexSearch from 'flexsearch';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -17,7 +17,7 @@ function ensureDataDir() {
 }
 
 function buildSearchIndex() {
-  searchIndex = new Document({
+searchIndex = new FlexSearch.Document({
     document: { id: 'id', index: ['content', 'buyer', 'tag', 'productId', 'stage'] },
     tokenize: 'forward',
     context: true,
