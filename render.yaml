@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: inquiry-voice-analyzer
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PORT
+        value: 3847
+      - key: HOST
+        value: 0.0.0.0
+      - key: ACCESS_TOKEN
+        generateValue: true
+      - key: PUBLIC_URL
+        sync: false
+    disk:
+      name: data
+      mountPath: /app/data
+      sizeGB: 1

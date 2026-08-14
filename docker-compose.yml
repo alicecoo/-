@@ -1,0 +1,13 @@
+services:
+  analyzer:
+    build: .
+    ports:
+      - "3847:3847"
+    environment:
+      - PORT=3847
+      - HOST=0.0.0.0
+      # - ACCESS_TOKEN=your-secret-password
+      # - PUBLIC_URL=https://your-domain.com
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

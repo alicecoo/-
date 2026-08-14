@@ -1,0 +1,19 @@
+{
+  "name": "inquiry-voice-analyzer",
+  "version": "1.0.0",
+  "description": "本地询单原声索引、售前售后分析与关键词检索",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "flexsearch": "^0.7.43",
+    "multer": "^1.4.5-lts.2"
+  }
+}

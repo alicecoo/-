@@ -1,0 +1,9 @@
+{
+  "dataFolders": [
+    "C:\\Users\\admin\\Downloads",
+    "C:\\Users\\admin\\Desktop\\全店铺成交明细"
+  ],
+  "filePatterns": ["*.csv"],
+  "watchFolders": false,
+  "port": 3847
+}
